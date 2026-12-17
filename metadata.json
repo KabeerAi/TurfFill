@@ -1,0 +1,6 @@
+{
+  "name": "TurfFill",
+  "description": "Book nearby indoor turfs online and fill last-minute player dropouts within a 5 to 15 km radius.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
